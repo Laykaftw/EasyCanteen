@@ -14,4 +14,5 @@ export type AdminStackParamList = {
   Dashboard: undefined;
   Preorders: undefined;
   ManageUsers: undefined;
+  Analytics: undefined;
 };

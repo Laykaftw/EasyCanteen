@@ -11,6 +11,7 @@ import { CreateMenuScreen } from './src/screens/chef/CreateMenuScreen';
 import { DashboardScreen } from './src/screens/admin/DashboardScreen';
 import { PreordersScreen as AdminPreordersScreen } from './src/screens/admin/PreordersScreen';
 import { ManageUsersScreen } from './src/screens/admin/ManageUsersScreen';
+import { AnalyticsScreen } from './src/screens/admin/AnalyticsScreen';
 import { AuthGateScreen } from './src/screens/auth/AuthGateScreen';
 import { StudentStackParamList, ChefStackParamList, AdminStackParamList } from './src/screens/types';
 import { AuthProvider, useAuth } from './src/services/AuthContext';
@@ -67,6 +68,11 @@ const AdminNavigator = () => (
       name="ManageUsers"
       component={ManageUsersScreen}
       options={{ title: 'Manage Users' }}
+    />
+    <AdminStack.Screen
+      name="Analytics"
+      component={AnalyticsScreen}
+      options={{ title: 'Analytics' }}
     />
   </AdminStack.Navigator>
 );

@@ -172,7 +172,7 @@ export const DashboardScreen = ({ navigation }: { navigation: DashboardScreenNav
                 <Text style={[typography.bodyBold, { color: colors.gray900 }]}>Analytics</Text>
                 <Text style={[typography.small, { color: colors.gray600, marginTop: spacing.sm }]}>View detailed performance metrics</Text>
               </View>
-              <Button title="Open" variant="ghost" onPress={() => {}} />
+              <Button title="Open" variant="ghost" onPress={() => navigation.navigate('Analytics')} />
             </View>
           </Card>
         </View>
